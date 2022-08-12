@@ -10,6 +10,8 @@ Las páginas web contenían información sobre las mascotas  y además, los dato
 
 Cabe aclarar que para elaborar dichas páginas no se había pedido consentimiento, ni se había comunicado a la Dirección Nacional de Protección de Datos Personales.
 
+Respuestas :
+
 1) Si nosotros consideramos que se ha cometido una ifraccion encontra de la ley de proteccion de datos personales ley n°25326
 
 2) Como citamos anteriormente es la ley n°25326 , articulo 1 "objeto" , Articulo 2 "datos personales", Articulo 5 "consentimiento", Articulo 6 "Informacion".
