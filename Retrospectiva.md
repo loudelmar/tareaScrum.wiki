@@ -1,0 +1,3 @@
+# Feedback sobre el trabajo final
+
+El trabajo que realizamos como equipo entre los integrantes que quedamos fue bueno , tuvimos una reunion previa en el cual aclaramos los puntos que teniamos que hacer cada uno de nosotros, y ademas pudimos responder las preguntas de etica juntos logrando asi una puesta en comun sobre la importancia de la manipulacion de datos y la consecuencia de su mal manejo . En cuanto a la comunicacion por ser el **primer proyecto** que encaramos juntos tal vez falto un poquito mas de comunicacion , pero nos comprometemos a que en los siguientes trabajos podamos tener mas reuniones para ir viendo el avance de cada uno de los integrantes. 
